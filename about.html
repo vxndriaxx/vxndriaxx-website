@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About </title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #141e30, #243b55);
+            color: #f9f9f9;
+            overflow-x: hidden;
+        }
+        nav {
+            background-color: #0f172a;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            animation: slideDown 1s ease-out;
+        }
+        nav .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #f9fafb;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #facc15;
+        }
+        @keyframes slideIn {
+            from { transform: translateY(-100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        @keyframes slideDown {
+            from { transform: translateY(-60px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        header {
+            background: #1f2937;
+            padding: 2rem;
+            text-align: center;
+            animation: slideIn 1s ease-out;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            color: #38bdf8;
+        }
+        header p {
+            margin-top: 0.5rem;
+            font-size: 1.2rem;
+            color: #cbd5e1;
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 1rem;
+        }
+        .about-section {
+            background: #334155;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            animation: slideIn 1s;
+        }
+        .about-section h2 {
+            color: #facc15;
+            margin-top: 0;
+        }
+        .about-section p {
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+        .about-section ul {
+            color: #e2e8f0;
+            margin-top: 1rem;
+            padding-left: 1.5rem;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: #1e293b;
+            color: #94a3b8;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">WanderSpots</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Places</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>About WanderSpots</h1>
+    </header>
+
+    <div class="container">
+        <section class="about-section">
+            <h2>Our Story</h2>
+            <p>
+IslandHoppers was born from a deep love for exploring the world's most captivating islands. We believe that island adventures are about more than just sun-kissed beaches; it's about uncovering hidden coves, unique cultures, and breathtaking landscapes that leave a lasting impression.
+            </p>
+           
+
+    <footer>
+        &copy; 2025 WanderSpots. All rights reserved.
+    </footer>
+</body>
+</html>
